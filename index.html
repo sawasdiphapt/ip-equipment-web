@@ -4,43 +4,36 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ระบบยืมคืนอุปกรณ์</title>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <h1>อุปกรณ์ทั้งหมด</h1>
-    <!doctype html>
-    <html lang="th">
-      <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>ระบบยืมคืนอุปกรณ์</title>
-        <link rel="stylesheet" href="styles.css" />
-      </head>
-      <body>
-        <header class="site-header">
-          <a href="index.html" class="logo">ยืมคืนอุปกรณ์</a>
-          <nav class="nav">
-            <a href="index.html">หน้าแรก</a>
-            <a href="#">รายการยืมของฉัน</a>
-            <a href="#">เข้าสู่ระบบ</a>
-          </nav>
-        </header>
-        <div class="toolbar">
-          <input id="search" type="search" placeholder="ค้นหาชื่ออุปกรณ์..." />
-          <select id="category">
-            <option value="">ทุกหมวด</option>
+    <header class="site-header">
+      <a href="index.html" class="logo">ยืมคืนอุปกรณ์</a>
+      <nav class="nav">
+        <a href="index.html">หน้าแรก</a>
+        <a href="#">รายการยืมของฉัน</a>
+        <a href="#">เข้าสู่ระบบ</a>
+      </nav>
+    </header>
 
-            Internet Programming · ใบงานสัปดาห์ที่ 2 10
-          </select>
-          <span id="summary" class="summary"></span>
-        </div>
-        <section id="card-grid" class="card-grid"></section>
+    <main class="container">
+      <h1>อุปกรณ์ทั้งหมด</h1>
+      <p>เลือกอุปกรณ์ที่ต้องการยืม สถานะสีเขียวคือยืมได้</p>
 
-        <footer class="site-footer">
-          Internet Programming · ใบงานสัปดาห์ที่ 1 6
-          <p>Internet Programming · สัปดาห์ที่ 1</p>
-        </footer>
-        <script src="app.js"></script>
-      </body>
-    </html>
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="ค้นหาชื่ออุปกรณ์..." />
+        <select id="category">
+          <option value="">ทุกหมวด</option>
+        </select>
+        <span id="summary" class="summary"></span>
+      </div>
+
+      <section id="card-grid" class="card-grid"></section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Internet Programming · สัปดาห์ที่ 1</p>
+    </footer>
+    <script src="app.js"></script>
   </body>
 </html>

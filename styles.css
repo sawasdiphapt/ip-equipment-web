@@ -103,29 +103,46 @@ body {
     flex-direction: column;
     gap: 8px;
   }
+}
 
-  .toolbar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 16px;
-  }
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
 
-  .toolbar input,
-  .toolbar select {
-    padding: 8px 12px;
-    font: inherit;
-    border: 1px solid #c5ced8;
-    border-radius: 6px;
-  }
+.toolbar input,
+.toolbar select {
+  padding: 8px 12px;
+  font: inherit;
+  border: 1px solid #c5ced8;
+  border-radius: 6px;
+}
 
-  .toolbar input {
-    flex: 1;
-    min-width: 200px;
-  }
-  .summary {
-    color: #555;
-    font-weight: bold;
-  }
+.toolbar input {
+  flex: 1;
+  min-width: 200px;
+}
+
+.summary {
+  color: #555;
+  font-weight: bold;
+}
+
+.btn {
+  display: block;
+  margin-top: 12px;
+  padding: 6px 16px;
+  font: inherit;
+  color: white;
+  background: #1f4e79;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #163a5a;
 }
