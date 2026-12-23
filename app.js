@@ -1,17 +1,26 @@
 // ---------- W03-P1: โหลดข้อมูลจากไฟล์ JSON ----------
 let equipments = [];
 
-function showMessage(text) {
+function showMessage(text, isError = false) {
   const message = document.createElement("p");
-  message.className = "message";
+  message.className = isError ? "message error" : "message";
   message.textContent = text;
   grid.replaceChildren(message);
 }
 
 async function loadEquipments() {
   showMessage("กํา ลังโหลด...");
-  const response = await fetch("data/equipment.json");
-  equipments = await response.json();
+  try {
+    const response = await fetch("data/equipment.json");
+    if (!response.ok) {
+      throw new Error(`โหลดข้อมูลไม่สํา เร็จ (HTTP ${response.status})`);
+    }
+    equipments = await response.json();
+    return true;
+  } catch (error) {
+    showMessage(error.message, true);
+    return false;
+  }
 }
 
 const grid = document.querySelector("#card-grid");
@@ -119,10 +128,9 @@ function loadStatus() {
 }
 
 async function start() {
-  await loadEquipments();
+  const ok = await loadEquipments();
+  if (!ok) return;
   loadStatus();
   fillCategories();
   applyFilters();
 }
-
-start();
